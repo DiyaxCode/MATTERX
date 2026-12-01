@@ -9,6 +9,7 @@ MATTERX is an interactive material selection tool inspired by **Ashby Charts**, 
 Visualize material properties, define selection constraints and discover suitable material candidates through an interactive bubble chart.
 
 "[https://matterx-ap5phpmmbzpn6lu3sixra7.streamlit.app/](https://matterx-ap5phpmmbzpn6lu3sixra7.streamlit.app/)"
+[works best on web]
 
 ---
 
